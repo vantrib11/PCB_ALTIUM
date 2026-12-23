@@ -1,0 +1,44 @@
+Removed Member From Class: ClassName=relay4channel Member=U3
+Removed Member From Class: ClassName=relay4channel Member=U4
+Added Component: Designator=*(BIG_Header 3)
+Added Component: Designator=C?(FP-GRM21B-0_15-IPC_B)
+Add component (AddParameter): Name = "Capacitance"; Value = "10uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X6S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "2mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Thickness"; Value = "1.25mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating (DC)"; Value = "25V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "1.25mm"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+12 Pin=*-4
+Added Pin To Net: NetName=+12 Pin=C?-1
+Added Pin To Net: NetName=+12 Pin=U6-2
+Added Pin To Net: NetName=+12 Pin=U6-3
+Added Net: Name=+12
+Added Pin To Net: NetName=3.3V Pin=C2-2
+Added Pin To Net: NetName=3.3V Pin=C3-2
+Added Pin To Net: NetName=3.3V Pin=L1-2
+Added Net: Name=3.3V
+Added Pin To Net: NetName=GND Pin=*-1
+Added Pin To Net: NetName=GND Pin=*-3
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=U6-4
+Added Net: Name=GND
+Added Pin To Net: NetName=NetC1_1 Pin=C1-1
+Added Pin To Net: NetName=NetC1_1 Pin=L1-1
+Added Pin To Net: NetName=NetC1_1 Pin=U6-5
+Added Net: Name=NetC1_1
+Added Pin To Net: NetName=NetC1_2 Pin=C1-2
+Added Pin To Net: NetName=NetC1_2 Pin=U6-6
+Added Net: Name=NetC1_2
+Added Pin To Net: NetName=RX Pin=*-2
+Added Pin To Net: NetName=RX Pin=MD1-35
+Added Net: Name=RX
+Added Pin To Net: NetName=TX Pin=*-3
+Added Pin To Net: NetName=TX Pin=MD1-34
+Added Net: Name=TX
+Added Member To Class: ClassName=relay4channel Member=Component * N?P
+Added Member To Class: ClassName=relay4channel Member=Component C? 10uF 0805
+Added Member To Class: ClassName=relay4channel Member=Component J? 2383942-6

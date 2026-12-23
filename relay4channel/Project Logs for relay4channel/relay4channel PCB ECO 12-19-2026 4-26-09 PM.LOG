@@ -1,0 +1,8 @@
+Change Component Designator: OldDesignator=C? NewDesignator=C4
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Added Component: Designator=J2(header3)
+Added Pin To Net: NetName=TX Pin=J2-1
+Added Pin To Net: NetName=RX Pin=J2-2
+Added Pin To Net: NetName=GND Pin=J2-3
+Added Member To Class: ClassName=relay4channel Member=Component * AC-DC 12V 3W Power Supply
+Added Member To Class: ClassName=relay4channel Member=Component J2 HEADER 3x1

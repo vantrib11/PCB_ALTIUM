@@ -1,0 +1,13 @@
+Change Component Designator: OldDesignator=MD? NewDesignator=MD1
+Added Component: Designator=*(AC-DC 12V 3W Power Supply)
+Added Component: Designator=U1(RELAY-TH_HF3FA-012-ZSTF)
+Added Component: Designator=U2(RELAY-TH_HF3FA-012-ZSTF)
+Added Component: Designator=U3(RELAY-TH_HF3FA-012-ZSTF)
+Added Component: Designator=U4(RELAY-TH_HF3FA-012-ZSTF)
+Added Component: Designator=U5(RELAY-TH_HF3FA-012-ZSTF)
+Added Member To Class: ClassName=relay4channel Member=Component * AC-DC 12V 3W Power Supply
+Added Member To Class: ClassName=relay4channel Member=Component U1 HF3FA/012-ZSTF(136)(257)
+Added Member To Class: ClassName=relay4channel Member=Component U2 HF3FA/012-ZSTF(136)(257)
+Added Member To Class: ClassName=relay4channel Member=Component U3 HF3FA/012-ZSTF(136)(257)
+Added Member To Class: ClassName=relay4channel Member=Component U4 HF3FA/012-ZSTF(136)(257)
+Added Member To Class: ClassName=relay4channel Member=Component U5 HF3FA/012-ZSTF(136)(257)

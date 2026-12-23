@@ -1,0 +1,13 @@
+Added Component: Designator=*(header3)
+Added Pin To Net: NetName=TX Pin=*-1
+Added Pin To Net: NetName=RX Pin=*-2
+Added Pin To Net: NetName=GND Pin=*-3
+Added Member To Class: ClassName=relay4channel Member=Component * AC-DC 12V 3W Power Supply
+Added Member To Class: ClassName=relay4channel Member=Component * HEADER 3x1
+Added Member To Class: ClassName=relay4channel Member=Component C1 0805
+Added Member To Class: ClassName=relay4channel Member=Component C2 0805
+Added Member To Class: ClassName=relay4channel Member=Component C3 0805
+Added Member To Class: ClassName=relay4channel Member=Component C? 10uF 0805
+Added Member To Class: ClassName=relay4channel Member=Component J? TERMINAL BLOCK 6P
+Added Member To Class: ClassName=relay4channel Member=Component L1 744787039
+Added Member To Class: ClassName=relay4channel Member=Component U6 AP63203WU-7

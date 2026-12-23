@@ -1,0 +1,12 @@
+Removed Member From Class: ClassName=relay4channel Member=U1
+Removed Member From Class: ClassName=relay4channel Member=U2
+Added Component: Designator=U?(RELAY-TH_HF3FA-012-ZSTF)
+Added Component: Designator=U?(RELAY-TH_HF3FA-012-ZSTF)
+Added Pin To Net: NetName=L Pin=*-2
+Added Net: Name=L
+Added Pin To Net: NetName=N Pin=*-1
+Added Pin To Net: NetName=N Pin=U?-5
+Added Pin To Net: NetName=N Pin=U?-5
+Added Net: Name=N
+Added Member To Class: ClassName=relay4channel Member=Component U? HF3FA/012-ZSTF(136)(257)
+Added Member To Class: ClassName=relay4channel Member=Component U? HF3FA/012-ZSTF(136)(257)

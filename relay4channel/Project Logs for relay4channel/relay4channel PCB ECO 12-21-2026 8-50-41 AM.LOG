@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=TERMINAL1 Pin=U1-2
+Removed Pin From Net: NetName=RL1 Pin=U1-4
+Removed Pin From Net: NetName=L Pin=U1-5
+Removed Pin From Net: NetName=TERMINAL2 Pin=U2-2
+Removed Pin From Net: NetName=RL2 Pin=U2-4
+Removed Pin From Net: NetName=L Pin=U2-5
+Added Pin To Net: NetName=RL1 Pin=U1-2
+Add Pin To Net: Unknown Pin: Pin U1-3
+Added Pin To Net: NetName=L Pin=U1-4
+Added Pin To Net: NetName=RL2 Pin=U2-2
+Add Pin To Net: Unknown Pin: Pin U2-3
+Added Pin To Net: NetName=L Pin=U2-4

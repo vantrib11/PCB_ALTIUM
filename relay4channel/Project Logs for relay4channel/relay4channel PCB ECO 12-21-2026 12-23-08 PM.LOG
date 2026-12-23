@@ -1,0 +1,5 @@
+Added Component: Designator=J3(HEADER6)
+Added Pin To Net: NetName=RX_NAP Pin=J3-1
+Added Pin To Net: NetName=TX_NAP Pin=J3-2
+Added Pin To Net: NetName=GND Pin=J3-6
+Added Member To Class: ClassName=relay4channel Member=Component J3 header 6

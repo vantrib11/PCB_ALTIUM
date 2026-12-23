@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=N Pin=U?-5
+Removed Pin From Net: NetName=N Pin=U?-5
+Added Pin To Net: NetName=L Pin=U?-5
+Added Pin To Net: NetName=L Pin=U?-5
+Added Member To Class: ClassName=relay4channel Member=Component U? HF3FA/012-ZSTF(136)(257)

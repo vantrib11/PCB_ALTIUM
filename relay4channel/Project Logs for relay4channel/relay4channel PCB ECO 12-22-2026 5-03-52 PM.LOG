@@ -1,0 +1,27 @@
+Removed Pin From Net: NetName=GND Pin=MD1-1
+Removed Pin From Net: NetName=GND Pin=MD1-15
+Removed Pin From Net: NetName=GND Pin=MD1-38
+Removed Pin From Net: NetName=GND Pin=MD1-39
+Removed Pin From Net: NetName=GND Pin=MD1-39
+Removed Pin From Net: NetName=GND Pin=MD1-39
+Removed Pin From Net: NetName=GND Pin=MD1-39
+Removed Pin From Net: NetName=GND Pin=MD1-39
+Removed Pin From Net: NetName=GND Pin=MD1-39
+Removed Pin From Net: NetName=GND Pin=MD1-39
+Removed Pin From Net: NetName=GND Pin=MD1-39
+Removed Pin From Net: NetName=GND Pin=MD1-39
+Added Component: Designator=U?(LCC-LAG_L17.6-W15.7_A7680C)
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-1
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-15
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-38
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-39
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-39
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-39
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-39
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-39
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-39
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-39
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-39
+Added Pin To Net: NetName=NetMD1_1 Pin=MD1-39
+Added Net: Name=NetMD1_1
+Added Member To Class: ClassName=relay4channel Member=Component U? A7680C

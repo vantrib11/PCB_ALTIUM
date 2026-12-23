@@ -1,0 +1,21 @@
+Removed Pin From Net: NetName=GND Pin=C3-1
+Removed Pin From Net: NetName=GND Pin=C4-1
+Removed Pin From Net: NetName=GND Pin=J2-1
+Removed Pin From Net: NetName=TX_NAP Pin=J2-2
+Removed Pin From Net: NetName=RX_NAP Pin=J2-3
+Removed Pin From Net: NetName=3.3V Pin=R6-2
+Removed Pin From Net: NetName=GND Pin=SW2-1
+Removed Pin From Net: NetName=GND Pin=SW3-1
+Removed Member From Class: ClassName=relay4channel Member=C3
+Removed Member From Class: ClassName=relay4channel Member=C4
+Removed Member From Class: ClassName=relay4channel Member=R6
+Removed Member From Class: ClassName=relay4channel Member=SW2
+Removed Member From Class: ClassName=relay4channel Member=SW3
+Added Component: Designator=J3(HEADER6)
+Added Pin To Net: NetName=RX_NAP Pin=J3-1
+Added Pin To Net: NetName=TX_NAP Pin=J3-2
+Added Pin To Net: NetName=GND Pin=J3-6
+Added Pin To Net: NetName=NetMD1_3 Pin=MD1-3
+Added Pin To Net: NetName=NetMD1_3 Pin=R5-1
+Added Net: Name=NetMD1_3
+Added Member To Class: ClassName=relay4channel Member=Component J3 header 6

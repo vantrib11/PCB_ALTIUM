@@ -1,0 +1,12 @@
+Added Component: Designator=U3(RELAY-TH_HF3FA-012-ZSTF)
+Added Component: Designator=U4(RELAY-TH_HF3FA-012-ZSTF)
+Added Pin To Net: NetName=GND Pin=U3-1
+Added Pin To Net: NetName=RL1 Pin=U3-2
+Added Pin To Net: NetName=TERMINAL1 Pin=U3-3
+Added Pin To Net: NetName=L Pin=U3-4
+Added Pin To Net: NetName=GND Pin=U4-1
+Added Pin To Net: NetName=RL2 Pin=U4-2
+Added Pin To Net: NetName=TERMINAL2 Pin=U4-3
+Added Pin To Net: NetName=L Pin=U4-4
+Added Member To Class: ClassName=relay4channel Member=Component U3 HF3FA/012-ZSTF(136)(257)
+Added Member To Class: ClassName=relay4channel Member=Component U4 HF3FA/012-ZSTF(136)(257)
